@@ -64,7 +64,7 @@ A envoyer dans le body de la requête
 ```json 
 {
 "name": "yo",
-"score" : 02
+"score" : 20
 }
 ```
 ### DELETE
