@@ -40,7 +40,6 @@ A envoyer dans le body de la requête
 ### DELETE
 `http://localhost:7000/salle/{id]` --> La requête supprime la salle de la base de donnée.
 
-
 ## Score 
 ### GET
 `http://localhost:7000/score` --> La requête renvoie toutes les donnée des scores de la basse de donné.
