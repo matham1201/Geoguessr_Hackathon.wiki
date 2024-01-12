@@ -11,6 +11,7 @@ Votre api est lancé sur le lien 'http://localhost:7000/'
 `http://localhost:7000/salle/{id}` --> La requête renvoie toutes les donnée de la salle correspondant a l'id.
 ### POST
 `http://localhost:7000/salle` --> La requête crée une salle dans la basse de donnée.
+
 A envoyer dans le body de la requête 
 ```json 
 {
@@ -24,6 +25,7 @@ A envoyer dans le body de la requête
 ```
 ### PUT
 `http://localhost:7000/salle/{id}` --> La requête crée une salle dans la basse de donnée.
+
 A envoyer dans le body de la requête 
 ```json 
 {
