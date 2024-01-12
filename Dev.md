@@ -32,6 +32,7 @@ Votre api est lancé sur le lien 'http://localhost:7000/'
 "disponibility": false
 "photo": "uploads/c.png"
 }
+```
 ### DELETE
 `http://localhost:7000/salle/{id]` --> La requête supprime la salle de la base de donnée.
 
