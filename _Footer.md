@@ -1,6 +1,6 @@
 
 ***
-### Application Crée par : 
+### GeoguessrYnov : 
 - Kylian Oger
 - Pierre-alexis FAVRIL
 - Remy BAMAS
