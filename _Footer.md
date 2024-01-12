@@ -2,6 +2,6 @@
 ***
 ### GeoguessrYnov : 
 - Kylian Oger
-- Pierre-alexis FAVRIL
+- Pierre-Alexis FAVRIL
 - Remy BAMAS
 - Matheo HAMON
