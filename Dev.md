@@ -40,3 +40,32 @@ A envoyer dans le body de la requête
 ### DELETE
 `http://localhost:7000/salle/{id]` --> La requête supprime la salle de la base de donnée.
 
+
+## Score 
+### GET
+`http://localhost:7000/score` --> La requête renvoie toutes les donnée des scores de la basse de donné.
+
+`http://localhost:7000/score/{id}` --> La requête renvoie toutes les donnée de du score correspondant a l'id.
+### POST
+`http://localhost:7000/score` --> La requête crée le score dans la basse de donnée.
+
+A envoyer dans le body de la requête 
+```json 
+{
+"name": "yo",
+"score" : 10
+}
+```
+### PUT
+`http://localhost:7000/score/{id}` --> La requête update le score correspondant a l'id dans la basse de donnée.
+
+A envoyer dans le body de la requête 
+```json 
+{
+"name": "yo",
+"score" : 02
+}
+```
+### DELETE
+`http://localhost:7000/score/{id]` --> La requête supprime le score de la base de donnée.
+
