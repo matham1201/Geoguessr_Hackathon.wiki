@@ -69,3 +69,5 @@ A envoyer dans le body de la requête
 ```
 ### DELETE
 `http://localhost:7000/score/{id]` --> La requête supprime le score de la base de donnée.
+
+***
