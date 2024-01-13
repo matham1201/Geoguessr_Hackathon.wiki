@@ -21,5 +21,3 @@ Sur cette page vous pouvez vous connecter sur la page admin avec les mdp: `admin
 
 
 
-![image](https://github.com/matham1201/Geoguessr_Hackathon/assets/78972408/d8153ae6-d4e9-442f-b3c3-630da6f1a2b0)
-
