@@ -1,8 +1,15 @@
 # Api
 Lancer l'Api 
+
+Effectuer `go run main.go` dans le dossier Api 
+
+ou :
 - `docker build -t geoguessr_api .`
 - ` docker run -d -p 7000:7000 geoguessr_api `
+
 Votre api est lancé sur le lien 'http://localhost:7000/'
+
+***
 
 ## Salle 
 ### GET
@@ -71,3 +78,21 @@ A envoyer dans le body de la requête
 `http://localhost:7000/score/{id]` --> La requête supprime le score de la base de donnée.
 
 ***
+## image
+### GET
+`http://localhost:7000/image/{id}` --> La requête renvoie l'image associer a l'id de la table room 
+
+***
+
+***
+## admin
+### POST
+`http://localhost:7000/admin` --> La requête envoie le username et le mdp pour que l'utilisateur se connecte.
+
+A envoyer dans le body de la requête 
+```json 
+{
+"username": "user1",
+"password" : "test"
+}
+```
