@@ -1,3 +1,34 @@
+# Langage utilisé
+
+Api : Golang
+
+BDD : MySql
+
+Front/Back : Next.Js
+
+## Lancer le projet : 
+
+1. Cloner le git 
+2. Ouvrer deux terminal 
+3. Le 1er terminal pour l'api:
+4. Aller dans la racine du dossier Api 
+5. Puis faite un go run main.go
+
+ou :
+- `docker build -t geoguessr_api .`
+- ` docker run -d -p 7000:7000 geoguessr_api `
+
+Votre api est lancé sur le lien 'http://localhost:7000/'
+
+6. Le 2eme terminale pour le Front/Back
+7. Aller dans la racine du dossier geoguessr 
+8. Exécuter npm i dans le terminale
+9. Exécuter npm run dev dans le terminale
+
+Votre App est lancé sur le lien 'http://localhost:3000/'
+
+***
+
 # Api
 Lancer l'Api 
 
